@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/Dhanyashree/Downloads/AirQuality_MLOps/mlruns/1/models/m-a6e1007a978e4fbe98c8100d8a9f25c1/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.10
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: pickle
+    sklearn_version: 1.9.1
+    skops_trusted_types: null
+mlflow_version: 3.17.1
+model_id: m-a6e1007a978e4fbe98c8100d8a9f25c1
+model_size_bytes: 1335127
+model_uuid: m-a6e1007a978e4fbe98c8100d8a9f25c1
+prompts: null
+run_id: ba26368d27cc473684ed117d1ac2bc66
+utc_time_created: '2026-10-15 17:52:13.775003'
